@@ -1,3 +1,5 @@
+>**功能处于不断迭代中，此文档非release文档，如果使用遇到问题请参考代码逻辑！**
+
 # 实现原理
 实现原理相关文章见:[Rabbit实现原理剖析](https://github.com/SusionSuc/AdvancedAndroid/blob/master/Rabbit%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86%E5%89%96%E6%9E%90/README.md)
 
